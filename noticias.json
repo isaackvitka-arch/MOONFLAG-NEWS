@@ -684,7 +684,7 @@
         "titulo": "Maxime Manga: romper las reglas de lo digital desde la textura, la raíz y la libertad creativa",
         "categoria": "Arte",
         "resumen": "Maxime Manga (@mboa.art) no pinta para agradar al algoritmo: rasga la pantalla hasta devolverle pulso humano. Entre trazos sin cálculo, pinceles por defecto y una \"tristeza colorida\" que se filtra sin pedir permiso, el artista detrás de colaboraciones con Apple, Procreate, Adidas y Ms. Lauryn Hill abre su estudio a MOONFLAG NEWS.",
-        "imagen": "img/max11.JPG",
+        "imagen": "img/max11.webp",
         "autor": "Isaac Mironov",
         "fecha": "16 de diciembre de 2026",
         "contenido": [
@@ -694,7 +694,7 @@
             },
             {
                 "tipo": "imagen",
-                "valor": "img/max2.JPG",
+                "valor": "img/max2.webp",
                 "pie": "Fotografías y obra cortesía de Maxime Manga (@mboa.art)."
             },
             {
@@ -703,7 +703,7 @@
             },
             {
                 "tipo": "imagen",
-                "valor": "img/baddies-aura.png",
+                "valor": "img/baddies-aura.webp",
                 "pie": "Fotografías y obra cortesía de Maxime Manga (@mboa.art)."
             },
             {
@@ -712,7 +712,7 @@
             },
             {
                 "tipo": "imagen",
-                "valor": "img/baddies-dont-smile.png",
+                "valor": "img/baddies-dont-smile.webp",
                 "pie": "Fotografías y obra cortesía de Maxime Manga (@mboa.art)."
             },
             {
@@ -721,7 +721,7 @@
             },
             {
                 "tipo": "imagen",
-                "valor": "img/i-d.png",
+                "valor": "img/i-d.webp",
                 "pie": "Fotografías y obra cortesía de Maxime Manga (@mboa.art)."
             },
             {
@@ -730,11 +730,11 @@
             },
             {
                 "tipo": "imagen",
-                "valor": "img/bodhi-tree.png"
+                "valor": "img/bodhi-tree.webp"
             },
             {
                 "tipo": "imagen",
-                "valor": "img/potus-ratus-1.png",
+                "valor": "img/potus-ratus-1.webp",
                 "pie": "Fotografías y obra cortesía de Maxime Manga (@mboa.art)."
             },
             {
@@ -743,7 +743,7 @@
             },
             {
                 "tipo": "imagen",
-                "valor": "img/meritocracy.png",
+                "valor": "img/meritocracy.webp",
                 "pie": "Fotografías y obra cortesía de Maxime Manga (@mboa.art)."
             },
             {
@@ -752,7 +752,7 @@
             },
             {
                 "tipo": "imagen",
-                "valor": "img/nra.png"
+                "valor": "img/nra.webp"
             },
             {
                 "tipo": "texto",
@@ -760,7 +760,7 @@
             },
             {
                 "tipo": "imagen",
-                "valor": "img/momentum-1.png",
+                "valor": "img/momentum-1.webp",
                 "pie": "Fotografías y obra cortesía de Maxime Manga (@mboa.art)."
             },
             {
@@ -769,7 +769,7 @@
             },
             {
                 "tipo": "imagen",
-                "valor": "img/max3.jpg",
+                "valor": "img/max3.webp",
                 "pie": "Fotografías y obra cortesía de Maxime Manga (@mboa.art)."
             }
         ]
